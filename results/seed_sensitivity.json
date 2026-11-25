@@ -1,0 +1,28 @@
+{
+  "image": {
+    "distinct_strategies": [
+      "entropy",
+      "least_confidence",
+      "margin",
+      "random"
+    ],
+    "best_full": "margin",
+    "p_wrong_winner_3_seeds": 0.0
+  },
+  "tabular": {
+    "distinct_strategies": [
+      "entropy/least_confidence/margin",
+      "random"
+    ],
+    "best_full": "entropy/least_confidence/margin",
+    "p_wrong_winner_3_seeds": 0.007
+  },
+  "text": {
+    "distinct_strategies": [
+      "entropy/least_confidence/margin",
+      "random"
+    ],
+    "best_full": "entropy/least_confidence/margin",
+    "p_wrong_winner_3_seeds": 0.029
+  }
+}
